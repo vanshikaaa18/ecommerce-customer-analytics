@@ -1,0 +1,12 @@
+{
+  "raw_rows": 541909,
+  "exact_duplicate_rows_removed": 5268,
+  "invalid_dates": 0,
+  "invalid_numeric_values": 0,
+  "cancelled_or_nonpositive_rows_excluded": 11763,
+  "revenue_outliers_flagged_not_removed": 42624,
+  "revenue_outlier_upper_fence": 38.4,
+  "rows_in_clean_sales": 524878,
+  "missing_customer_id_in_sales": 132186,
+  "clean_revenue": 10642110.8
+}

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Data: download locally from Kaggle; do not commit source extracts
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*.csv
+data/processed/*.db
+!data/processed/.gitkeep
+
+# App and OS artifacts
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+
+# Power BI temporary files
+dashboard/*.pbix
+dashboard/~$*
